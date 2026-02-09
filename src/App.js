@@ -1,23 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { Component } from 'react'; // 리액트를 구현할 수 있는 플러그인을 연결
+import Footer from './components/Footer';
+import Header from './components/Header';
+import Main from './components/Main';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit12 <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Header />
+      <Main name="chanyb" />
+      <Footer />
     </div>
   );
 }
